@@ -69,3 +69,4 @@ Both stages run in one chain: the impulse response shapes the room, then the cab
 Audiothing Wall Of Sound is a trademark of its respective owner. Windows is a trademark of Microsoft Corporation. Impulse response libraries and cabinet formats ship under their own vendor terms.
 
 <!-- m:cb0226d52b -->
+
